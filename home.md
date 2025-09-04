@@ -1,55 +1,62 @@
 ---
 title: Home
 ---
-# ArtisanPack UI CMS Framework
 
-## Overview
+# ArtisanPack UI CMS Framework Documentation
 
-The ArtisanPack UI CMS Framework is a modular content management system framework built on top of Laravel. It provides a structured way to build and extend CMS functionality through a module-based architecture.
-
-## Core Concepts
-
-### Modules
-
-The framework is built around the concept of modules. A module is a self-contained unit of functionality that can be registered with the framework. There are four types of modules:
-
-1. **Base Module**: Implements the `Module` interface and provides basic functionality.
-2. **Admin Module**: Extends the base module with admin-specific functionality.
-3. **Public Module**: Extends the base module with public-facing functionality.
-4. **Auth Module**: Extends the base module with authentication-specific functionality.
-
-Each module type has its own initialization method that is called at the appropriate time during the application lifecycle.
-
-### Event System
-
-The framework uses the Eventy event system to provide hooks for extending functionality. This allows modules to register actions and filters that can be triggered at various points in the application lifecycle.
-
-### API Authentication
-
-The framework uses Laravel Sanctum for API authentication. Sanctum provides a simple way to authenticate single-page applications (SPAs), mobile applications, and simple token-based APIs. The framework includes pre-configured routes, controllers, and policies that work with Sanctum to provide secure API endpoints.
-
-### Settings
-
-The framework includes a Settings module that provides a way to store and retrieve application settings. Settings can be categorized and are stored in the database.
-
-## Global Helper
-
-The framework provides a global helper function `cmsFramework()` that returns an instance of the Functions utility. This utility provides access to all functions registered by modules.
-
-## Integration with Laravel
-
-The framework is integrated with Laravel through a service provider that registers the framework with the Laravel service container and loads migrations and views.
+Welcome to the ArtisanPack UI CMS Framework documentation. This comprehensive guide will help you understand and implement the framework's features in your Laravel applications.
 
 ## Getting Started
 
-To use the framework, you need to:
+Start your journey with the CMS Framework:
 
-1. Install the package via Composer
-2. Register the service provider in your Laravel application
-3. Create and register your own modules
+- **[Overview](overview)** - General overview of the CMS Framework and its core concepts
+- **[Getting Started](getting-started)** - Installation, configuration, and initial setup
+  - [Installation](getting-started/installation) - Install and set up the framework
+  - [Configuration](getting-started/configuration) - Configure your CMS settings
+  - [AI Guidelines](getting-started/ai-guidelines) - Development guidelines for AI-assisted development
 
-## Available Modules
+## Core Features
 
-Currently, the framework includes the following modules:
+Explore the framework's comprehensive feature set:
 
-- **Settings**: Provides functionality for managing application settings
+- **[Core Features](core-features)** - Complete overview of all framework features
+  - **[Administration](core-features/administration)** - Admin interface and dashboard management
+  - **[Security](core-features/security)** - User management, authentication, and security
+  - **[Content Management](core-features/content)** - Content types, settings, and notifications  
+  - **[Progressive Web App](core-features/pwa)** - PWA functionality and integration
+
+## API Documentation
+
+- **[API Documentation](api)** - Complete REST API reference
+  - [API Examples](api/examples) - Practical API usage examples
+
+## Development Resources
+
+For developers building with the framework:
+
+- **[Development Guides](development)** - Comprehensive development resources
+  - [Framework Core](development/framework-core) - Core architecture and components
+  - [Comprehensive Development Guide](development/comprehensive-guide) - Complete development tutorial
+  - [Custom CMS Implementation](development/custom-cms-implementation) - Building custom CMS solutions
+  - [Implementing Themes](development/implementing-themes) - Theme development guide
+  - [Themes](development/themes) - Theme system overview
+  - [Plugins](development/plugins) - Plugin development and management
+  - [Contributing Guide](development/contributing-guide) - Contribution guidelines
+
+## Usage Guides
+
+Practical guides for using the framework:
+
+- **[Guides](guides)** - Practical tutorials and reference materials
+  - [Usage Guide](guides/usage) - Comprehensive feature usage guide
+  - [Performance Testing](guides/performance-testing) - Performance optimization guide
+  - [Error Handling](guides/error-handling) - Error handling and debugging strategies
+
+## Quick Links
+
+- [GitHub Repository](https://github.com/artisanpack/ui-cms-framework)
+- [Composer Package](https://packagist.org/packages/artisanpack/ui-cms-framework)
+- [License](../LICENSE)
+- [Contributing Guidelines](../CONTRIBUTING.md)
+- [Changelog](../CHANGELOG.md)
